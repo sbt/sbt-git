@@ -25,7 +25,7 @@ lazy val jgitVersion = Def.setting {
 libraryDependencies ++= Seq(
   "org.eclipse.jgit" % "org.eclipse.jgit" % jgitVersion.value,
   "com.michaelpollmeier" % "versionsort" % "1.0.17",
-  "org.scalameta" %% "munit" % "1.3.6" % Test
+  "org.scalameta" %% "munit" % "1.3.7" % Test
 )
 
 (pluginCrossBuild / sbtVersion) := {
